@@ -5,7 +5,7 @@
 这里收集我自用并逐步公开的 AI Skills。每个 Skill 都是一个可以被 Agent 读取的结构化工作流，用来把重复任务做得更稳、更省心。
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-5-10B981?style=for-the-badge)](#skills)
+[![Skills](https://img.shields.io/badge/Skills-16-10B981?style=for-the-badge)](#skills)
 [![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-8B5CF6?style=for-the-badge)](https://agentskills.io)
 
 ![Codex](https://img.shields.io/badge/Codex-Skill-10B981?style=flat-square&logo=openai&logoColor=white)
@@ -58,6 +58,17 @@
 | 每日读书 | [daily-reading](#daily-reading) | 记录与学习 | 进入读书模式，基于授权记忆维护阅读画像并生成每周推荐书单 | [安装](https://github.com/yxcops/songguo-skills/tree/main/daily-reading) |
 | 小松鼠配图 | [xiao-songshu-peitu](#xiao-songshu-peitu) | 内容与配图 | 用固定小松鼠 IP 为中文内容生成正文配图方案和提示词 | [安装](https://github.com/yxcops/songguo-skills/tree/main/xiao-songshu-peitu) |
 | Codex Skill 启动台 | [codex-skill-launchpad](#codex-skill-launchpad) | Codex 工作流 | 把 Codex Skills 做成可视化入口项目和专属对话 | [安装](https://github.com/yxcops/songguo-skills/tree/main/codex-skill-launchpad) |
+| 离线记录同步与纠错 | [offline-record-sync](./offline-record-sync/SKILL.md) | 小程序工程 | 处理断网补传、重复提交、撤回、编辑与旧响应覆盖等同步问题。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/offline-record-sync) |
+| 云额度审计与低频运行 | [audit-cloud-usage](./audit-cloud-usage/SKILL.md) | 小程序工程 | 盘点低频小程序的监听、轮询、定时任务、云数据库读取与缓存刷新。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/audit-cloud-usage) |
+| 名单导入与身份纠错 | [reconcile-roster-identities](./reconcile-roster-identities/SKILL.md) | 小程序工程 | 处理接龙和名单导入、同名异人、别名、人员改名及从单条记录移除误录姓名。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/reconcile-roster-identities) |
+| 业务规则改版与历史回放 | [replay-rule-changes](./replay-rule-changes/SKILL.md) | 小程序工程 | 切换等级、会员、奖励或积分规则时，按业务时间选规，用历史只读回放考察影响。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/replay-rule-changes) |
+| 小程序主题还原 | [miniapp-theme-craft](./miniapp-theme-craft/SKILL.md) | 小程序工程 | 把已确认的主题设计稿拆成背景、人物遮罩和可交互控件，核对小程序实机还原度。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/miniapp-theme-craft) |
+| 小程序真机界面验收 | [miniapp-ui-device-review](./miniapp-ui-device-review/SKILL.md) | 小程序工程 | 排查徽章与姓名错位、触摸范围、键盘遮挡、长文本折行和微信设备差异。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/miniapp-ui-device-review) |
+| 小程序端到端交互验收 | [miniapp-flow-acceptance](./miniapp-flow-acceptance/SKILL.md) | 小程序工程 | 梳理页面按钮、权限、返回路径、弹窗生命周期和设置持久化，验证完整操作流程。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/miniapp-flow-acceptance) |
+| 云部署与多人验收 | [verify-cloud-deployment](./verify-cloud-deployment/SKILL.md) | 小程序工程 | 验证云函数实际部署包、分页容量、线上配置、多人权限与恢复路径。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/verify-cloud-deployment) |
+| 微信预览与版本交付 | [deliver-wechat-build](./deliver-wechat-build/SKILL.md) | 小程序工程 | 生成微信预览、核对开发版上传、体验版指向、包体和审核准备，追踪每个交付状态。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/deliver-wechat-build) |
+| 多工作树收口 | [integrate-feature-worktrees](./integrate-feature-worktrees/SKILL.md) | 小程序工程 | 将多个对话和工作树中的功能接回指定版本，避免漏提交、混入私改或交付错包。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/integrate-feature-worktrees) |
+| 会员订单与权益核对 | [verify-payment-lifecycle](./verify-payment-lifecycle/SKILL.md) | 小程序工程 | 验证支付通知、主动查单、权益发放、退款补偿，以及未开放会员时的空闲成本。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/verify-payment-lifecycle) |
 
 ---
 

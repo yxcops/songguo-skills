@@ -1,0 +1,4 @@
+interface:
+  display_name: "离线记录同步与纠错"
+  short_description: "处理断网补传、重复提交、撤回、编辑与旧响应覆盖等同步问题。"
+  default_prompt: "用 $offline-record-sync 核对设备断网后修改并撤回一条记录的最终状态。"

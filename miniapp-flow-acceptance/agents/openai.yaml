@@ -1,0 +1,4 @@
+interface:
+  display_name: "小程序端到端交互验收"
+  short_description: "梳理页面按钮、权限、返回路径、弹窗生命周期和设置持久化，验证完整操作流程。"
+  default_prompt: "用 $miniapp-flow-acceptance 从用户入口开始梳理成员管理和设置，生成按钮验收表。"

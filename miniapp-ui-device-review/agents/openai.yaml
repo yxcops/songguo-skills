@@ -1,0 +1,4 @@
+interface:
+  display_name: "小程序真机界面验收"
+  short_description: "排查徽章与姓名错位、触摸范围、键盘遮挡、长文本折行和微信设备差异。"
+  default_prompt: "用 $miniapp-ui-device-review 检查带双人姓名与等级标识的列表在窄屏上的显示和点击。"

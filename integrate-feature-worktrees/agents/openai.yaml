@@ -1,0 +1,4 @@
+interface:
+  display_name: "多工作树收口"
+  short_description: "将多个对话和工作树中的功能接回指定版本，避免漏提交、混入私改或交付错包。"
+  default_prompt: "用 $integrate-feature-worktrees 列出本轮各功能提交，把已验收的成果合到一起并核对最终产物。"

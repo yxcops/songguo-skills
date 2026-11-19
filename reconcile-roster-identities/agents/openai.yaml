@@ -1,0 +1,4 @@
+interface:
+  display_name: "名单导入与身份纠错"
+  short_description: "处理接龙和名单导入、同名异人、别名、人员改名及从单条记录移除误录姓名。"
+  default_prompt: "用 $reconcile-roster-identities 把一份有重名的接龙整理成可核对的名单，保留历史记录。"

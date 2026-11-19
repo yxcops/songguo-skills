@@ -1,0 +1,4 @@
+interface:
+  display_name: "会员订单与权益核对"
+  short_description: "验证支付通知、主动查单、权益发放、退款补偿，以及未开放会员时的空闲成本。"
+  default_prompt: "用 $verify-payment-lifecycle 检查会员支付补查、重复回调和退款时权益的状态。"

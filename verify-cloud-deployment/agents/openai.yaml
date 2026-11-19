@@ -1,0 +1,4 @@
+interface:
+  display_name: "云部署与多人验收"
+  short_description: "验证云函数实际部署包、分页容量、线上配置、多人权限与恢复路径。"
+  default_prompt: "用 $verify-cloud-deployment 核对云函数部署后的真实包、权限与大列表读取。"

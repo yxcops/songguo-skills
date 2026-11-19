@@ -5,7 +5,7 @@
 This repository collects AI Skills that I use, refine, and gradually publish. Each Skill is a structured workflow that an Agent can read and follow to perform recurring tasks more reliably.
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-5-10B981?style=for-the-badge)](#skills)
+[![Skills](https://img.shields.io/badge/Skills-16-10B981?style=for-the-badge)](#skills)
 [![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-8B5CF6?style=for-the-badge)](https://agentskills.io)
 
 ![Codex](https://img.shields.io/badge/Codex-Skill-10B981?style=flat-square&logo=openai&logoColor=white)
@@ -58,6 +58,17 @@ The Skills I use most and consider easiest for others to inspect and install.
 | Daily Reading | [daily-reading](#daily-reading) | Notes & Learning | Enter reading mode, maintain a memory-aware profile, and generate a weekly book list | [Install](https://github.com/yxcops/songguo-skills/tree/main/daily-reading) |
 | Squirrel Illustration | [xiao-songshu-peitu](#xiao-songshu-peitu) | Content & Visuals | Create fixed squirrel-IP illustration plans and prompts for Chinese content | [Install](https://github.com/yxcops/songguo-skills/tree/main/xiao-songshu-peitu) |
 | Codex Skill Launchpad | [codex-skill-launchpad](#codex-skill-launchpad) | Codex Workflow | Turn Codex Skills into visible entry folders and dedicated Codex chats | [Install](https://github.com/yxcops/songguo-skills/tree/main/codex-skill-launchpad) |
+| Offline record synchronization | [offline-record-sync](./offline-record-sync/SKILL.md) | Mini-program engineering | Reconcile retries, stale acknowledgements and retractions. | [Install](https://github.com/yxcops/songguo-skills/tree/main/offline-record-sync) |
+| Cloud usage audit | [audit-cloud-usage](./audit-cloud-usage/SKILL.md) | Mini-program engineering | Measure idle reads, polling and scheduled work. | [Install](https://github.com/yxcops/songguo-skills/tree/main/audit-cloud-usage) |
+| Roster identity reconciliation | [reconcile-roster-identities](./reconcile-roster-identities/SKILL.md) | Mini-program engineering | Resolve duplicate names and scope historical corrections. | [Install](https://github.com/yxcops/songguo-skills/tree/main/reconcile-roster-identities) |
+| Versioned rules and historical replay | [replay-rule-changes](./replay-rule-changes/SKILL.md) | Mini-program engineering | Replay effective-dated changes against a read-only snapshot. | [Install](https://github.com/yxcops/songguo-skills/tree/main/replay-rule-changes) |
+| Mini-program theme implementation | [miniapp-theme-craft](./miniapp-theme-craft/SKILL.md) | Mini-program engineering | Implement approved artwork as interactive controls. | [Install](https://github.com/yxcops/songguo-skills/tree/main/miniapp-theme-craft) |
+| Device UI review | [miniapp-ui-device-review](./miniapp-ui-device-review/SKILL.md) | Mini-program engineering | Check narrow screens, badge alignment and touch targets. | [Install](https://github.com/yxcops/songguo-skills/tree/main/miniapp-ui-device-review) |
+| Mini-program flow acceptance | [miniapp-flow-acceptance](./miniapp-flow-acceptance/SKILL.md) | Mini-program engineering | Test navigation, saved preferences and exports end to end. | [Install](https://github.com/yxcops/songguo-skills/tree/main/miniapp-flow-acceptance) |
+| Cloud deployment acceptance | [verify-cloud-deployment](./verify-cloud-deployment/SKILL.md) | Mini-program engineering | Verify the deployed artifact, permissions and pagination. | [Install](https://github.com/yxcops/songguo-skills/tree/main/verify-cloud-deployment) |
+| WeChat build delivery | [deliver-wechat-build](./deliver-wechat-build/SKILL.md) | Mini-program engineering | Connect preview codes and trial versions to a specific build. | [Install](https://github.com/yxcops/songguo-skills/tree/main/deliver-wechat-build) |
+| Feature worktree integration | [integrate-feature-worktrees](./integrate-feature-worktrees/SKILL.md) | Mini-program engineering | Integrate tested feature ranges and verify the final build. | [Install](https://github.com/yxcops/songguo-skills/tree/main/integrate-feature-worktrees) |
+| Payment and entitlement checks | [verify-payment-lifecycle](./verify-payment-lifecycle/SKILL.md) | Mini-program engineering | Reconcile payment, entitlement and refund events. | [Install](https://github.com/yxcops/songguo-skills/tree/main/verify-payment-lifecycle) |
 
 ---
 

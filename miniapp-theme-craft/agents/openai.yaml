@@ -1,0 +1,4 @@
+interface:
+  display_name: "小程序主题还原"
+  short_description: "把已确认的主题设计稿拆成背景、人物遮罩和可交互控件，核对小程序实机还原度。"
+  default_prompt: "用 $miniapp-theme-craft 按设计稿逐项核对主题在真实页面中的控件与人物层次。"
