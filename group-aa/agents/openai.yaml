@@ -1,0 +1,4 @@
+interface:
+  display_name: "聚会 AA 算账"
+  short_description: "按每项活动的实际名单分摊费用，核对账单并算清每个人应付或应收的钱"
+  default_prompt: "请用 $group-aa 按这次各项活动的名单和实付账单算出每人应付金额，核对总账。"

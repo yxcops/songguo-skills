@@ -5,7 +5,7 @@
 这里收集我自用并逐步公开的 AI Skills。每个 Skill 都是一个可以被 Agent 读取的结构化工作流，用来把重复任务做得更稳、更省心。
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-16-10B981?style=for-the-badge)](#skills)
+[![Skills](https://img.shields.io/badge/Skills-17-10B981?style=for-the-badge)](#skills)
 [![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-8B5CF6?style=for-the-badge)](https://agentskills.io)
 
 ![Codex](https://img.shields.io/badge/Codex-Skill-10B981?style=flat-square&logo=openai&logoColor=white)
@@ -56,6 +56,7 @@
 | Obsidian 日记本 | [obsidian-diary](#obsidian-diary) | 记录与学习 | 稳定记录当天日记、明确补写历史日记、检查格式并导出文本 | [安装](https://github.com/yxcops/songguo-skills/tree/main/obsidian-diary) |
 | 共享记忆库 | [shared-memory-hub](#shared-memory-hub) | 记忆与协作 | 给多个 AI Agent 共用一套 Obsidian 或本地 Markdown 共享记忆库 | [安装](https://github.com/yxcops/songguo-skills/tree/main/shared-memory-hub) |
 | 每日读书 | [daily-reading](#daily-reading) | 记录与学习 | 进入读书模式，基于授权记忆维护阅读画像并生成每周推荐书单 | [安装](https://github.com/yxcops/songguo-skills/tree/main/daily-reading) |
+| 聚会 AA 算账 | [group-aa](./group-aa/SKILL.md) | 日常生活 | 按各项活动的名单分摊实付费用，核对账单并列出每人该转给谁多少钱。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/group-aa) |
 | 小松鼠配图 | [xiao-songshu-peitu](#xiao-songshu-peitu) | 内容与配图 | 用固定小松鼠 IP 为中文内容生成正文配图方案和提示词 | [安装](https://github.com/yxcops/songguo-skills/tree/main/xiao-songshu-peitu) |
 | Codex Skill 启动台 | [codex-skill-launchpad](#codex-skill-launchpad) | Codex 工作流 | 把 Codex Skills 做成可视化入口项目和专属对话 | [安装](https://github.com/yxcops/songguo-skills/tree/main/codex-skill-launchpad) |
 | 离线记录同步与纠错 | [offline-record-sync](./offline-record-sync/SKILL.md) | 小程序工程 | 处理断网补传、重复提交、撤回、编辑与旧响应覆盖等同步问题。 | [安装](https://github.com/yxcops/songguo-skills/tree/main/offline-record-sync) |

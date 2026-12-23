@@ -5,7 +5,7 @@
 This repository collects AI Skills that I use, refine, and gradually publish. Each Skill is a structured workflow that an Agent can read and follow to perform recurring tasks more reliably.
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-16-10B981?style=for-the-badge)](#skills)
+[![Skills](https://img.shields.io/badge/Skills-17-10B981?style=for-the-badge)](#skills)
 [![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-8B5CF6?style=for-the-badge)](https://agentskills.io)
 
 ![Codex](https://img.shields.io/badge/Codex-Skill-10B981?style=flat-square&logo=openai&logoColor=white)
@@ -56,6 +56,7 @@ The Skills I use most and consider easiest for others to inspect and install.
 | Obsidian Diary | [obsidian-diary](#obsidian-diary) | Notes & Learning | Write current-day diary entries, backfill old entries explicitly, check format, and export text | [Install](https://github.com/yxcops/songguo-skills/tree/main/obsidian-diary) |
 | Shared Memory Hub | [shared-memory-hub](#shared-memory-hub) | Memory & Collaboration | Build a shared Obsidian or Markdown memory vault for multiple AI Agents | [Install](https://github.com/yxcops/songguo-skills/tree/main/shared-memory-hub) |
 | Daily Reading | [daily-reading](#daily-reading) | Notes & Learning | Enter reading mode, maintain a memory-aware profile, and generate a weekly book list | [Install](https://github.com/yxcops/songguo-skills/tree/main/daily-reading) |
+| Group expense splitting | [group-aa](./group-aa/SKILL.md) | Everyday life | Split costs by attendance, reconcile receipts and calculate who pays whom. | [Install](https://github.com/yxcops/songguo-skills/tree/main/group-aa) |
 | Squirrel Illustration | [xiao-songshu-peitu](#xiao-songshu-peitu) | Content & Visuals | Create fixed squirrel-IP illustration plans and prompts for Chinese content | [Install](https://github.com/yxcops/songguo-skills/tree/main/xiao-songshu-peitu) |
 | Codex Skill Launchpad | [codex-skill-launchpad](#codex-skill-launchpad) | Codex Workflow | Turn Codex Skills into visible entry folders and dedicated Codex chats | [Install](https://github.com/yxcops/songguo-skills/tree/main/codex-skill-launchpad) |
 | Offline record synchronization | [offline-record-sync](./offline-record-sync/SKILL.md) | Mini-program engineering | Reconcile retries, stale acknowledgements and retractions. | [Install](https://github.com/yxcops/songguo-skills/tree/main/offline-record-sync) |
